@@ -1,0 +1,357 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Research directions: Gabriel Tonini Lopes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap">
+<style>
+:root{--ink:#1d1d1f;--ink-2:#3c4043;--muted:#5f6368;--faint:#8a8f96;--line:#e6e6e6;--line-2:#eef0f2;--card:#f7f8fa;
+--accent:#1b4f8a;--accent-soft:#eef3fa;--navy:#123b5d;--orange:#e66a2c;--green:#2f7a52;--red:#b4402a;--amber:#e39a32;
+--prose:1068px;--radius:8px;--sans:"Noto Sans",-apple-system,"Segoe UI",Helvetica,Arial,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font-family:var(--sans);font-size:17px;line-height:1.65;-webkit-font-smoothing:antialiased}
+a{color:var(--accent);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:var(--prose);margin:0 auto;padding:0 20px}
+.nav{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+.nav .inner{max-width:var(--prose);margin:0 auto;display:flex;gap:20px;height:48px;align-items:center;padding:0 20px;overflow-x:auto;white-space:nowrap;font-size:14px}
+.nav a{color:var(--muted);padding:13px 0;border-bottom:2px solid transparent}.nav a:hover{color:var(--ink);text-decoration:none;border-bottom-color:var(--accent)}
+.hero{text-align:center;padding:56px 0 10px}
+.hero h1{font-size:clamp(1.9rem,5vw,2.55rem);line-height:1.18;margin:0 0 14px;font-weight:700;letter-spacing:-.01em}
+.hero .who{font-size:1.1rem;color:var(--ink-2);margin:0}
+.hero .aff{font-size:.95rem;color:var(--muted);margin:2px 0 0}
+.lead-box{background:#f4f9ff;border-radius:var(--radius);margin:26px 0 8px;padding:18px 22px}
+.lead-box p{margin:0;font-size:1.04rem;line-height:1.68;color:var(--ink-2)}
+.k{font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:#2d6ba8;font-weight:700;margin-right:10px}
+.toc{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:22px 0 10px}
+@media(max-width:760px){.toc{grid-template-columns:1fr}}
+.toc a{display:block;border:1px solid var(--line);border-radius:var(--radius);padding:12px 14px;color:var(--ink);font-size:.95rem;line-height:1.4}
+.toc a:hover{border-color:var(--accent);text-decoration:none}
+.toc .n{color:var(--accent);font-weight:700;margin-right:6px}
+.section{padding:46px 0 10px;scroll-margin-top:58px;border-top:1px solid var(--line-2)}
+.section h2{font-size:1.72rem;margin:0 0 6px;line-height:1.25}
+.section .tag{font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;color:var(--accent);font-weight:700}
+.callout{background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 var(--radius) var(--radius) 0;padding:14px 18px;margin:16px 0 22px}
+.callout .k{display:block;margin-bottom:4px;color:var(--accent)}
+.callout p{margin:0;font-size:1.08rem;font-weight:500}
+figure{margin:10px 0 24px;border:1px solid var(--line);border-radius:var(--radius);padding:14px;background:#fff}
+figure svg{width:100%;height:auto;display:block}
+figcaption{font-size:.9rem;color:var(--muted);margin-top:10px;line-height:1.55}figcaption b{color:var(--ink-2)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-bottom:14px}
+@media(max-width:860px){.grid3{grid-template-columns:1fr}}
+.cell{border-top:3px solid var(--accent);background:var(--card);border-radius:0 0 var(--radius) var(--radius);padding:12px 16px}
+.cell.problem{border-top-color:var(--red)}.cell.plan{border-top-color:var(--navy)}.cell.payoff{border-top-color:var(--green)}
+.cell h4{margin:0 0 6px;font-size:.78rem;letter-spacing:.1em;text-transform:uppercase}
+.cell.problem h4{color:var(--red)}.cell.plan h4{color:var(--navy)}.cell.payoff h4{color:var(--green)}
+.cell p{margin:0;font-size:.97rem;line-height:1.6;color:var(--ink-2)}
+.refs{font-size:.86rem;color:var(--muted);margin:6px 0 20px}
+footer{border-top:1px solid var(--line);margin-top:40px;padding:22px 0 40px;font-size:.88rem;color:var(--muted);text-align:center}
+svg text{font-family:var(--sans)}
+@keyframes walk{0%{transform:translate(0,0)}20%{transform:translate(60px,0)}40%{transform:translate(60px,60px)}60%{transform:translate(120px,60px)}80%,100%{transform:translate(180px,60px)}}
+.agent{animation:walk 5s ease-in-out infinite}
+@keyframes pulse{0%,100%{opacity:.25}50%{opacity:1}}.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes flow{to{stroke-dashoffset:-24}}.flow{stroke-dasharray:6 6;animation:flow 1.2s linear infinite}
+@media(prefers-reduced-motion:reduce){.agent,.pulse,.flow{animation:none}}
+</style></head><body>
+<nav class="nav"><div class="inner">
+<a href="#envs">1 · RL environments</a><a href="#credit">2 · Credit assignment</a><a href="#rewards">3 · Non-verifiable rewards</a>
+<a href="#loops">4 · Looped transformers</a><a href="#ih">5 · Mid-run rule conflicts</a><a href="#collusion">6 · Collusion</a></div></nav>
+
+<div class="wrap">
+<header class="hero">
+<h1>Research directions in post-training and agent safety</h1>
+<p class="who">Gabriel Tonini Lopes</p><p class="aff">University College London · December 2026</p>
+</header>
+
+<div class="lead-box"><p><span class="k">TL;DR</span>Six research directions. Three are about making RL post-training work better: environments, credit assignment and rewards. Three are about keeping more capable agents understandable and safe: looped computation, mid-run rule conflicts and collusion. Each is stated as one core question, the problem, the plan, and the payoff.</p></div>
+
+<div class="toc">
+<a href="#envs"><span class="n">1</span>What makes an RL environment teach skills that transfer?</a>
+<a href="#credit"><span class="n">2</span>Which actions in a long run actually caused the outcome?</a>
+<a href="#rewards"><span class="n">3</span>Does judge-based RL improve the model, or only please the judge?</a>
+<a href="#loops"><span class="n">4</span>What does a looped model compute without writing it down?</a>
+<a href="#ih"><span class="n">5</span>Why do agents break rules when a conflict appears mid-run?</a>
+<a href="#collusion"><span class="n">6</span>Do agents start colluding without being told to?</a>
+</div>
+
+<!-- 1 ENVS -->
+<section class="section" id="envs">
+<span class="tag">Direction 1 · RL post-training</span>
+<h2>A theory of RL environments</h2>
+<div class="callout"><span class="k">Core question</span><p>What makes an RL environment teach skills that carry over to new tasks?</p></div>
+<figure>
+<svg viewBox="0 0 960 300" role="img" aria-label="An agent moving through a grid environment, then being tested on new environments">
+ <text x="20" y="24" font-size="15" font-weight="700" fill="#1d1d1f">Training environment</text>
+ <g transform="translate(20,40)">
+  <g stroke="#d5d9df" fill="#f7f8fa">
+   <rect x="0" y="0" width="60" height="60"/><rect x="60" y="0" width="60" height="60"/><rect x="120" y="0" width="60" height="60" fill="#e9ecef"/><rect x="180" y="0" width="60" height="60"/>
+   <rect x="0" y="60" width="60" height="60" fill="#e9ecef"/><rect x="60" y="60" width="60" height="60"/><rect x="120" y="60" width="60" height="60"/><rect x="180" y="60" width="60" height="60" fill="#e8f3ec"/>
+   <rect x="0" y="120" width="60" height="60"/><rect x="60" y="120" width="60" height="60" fill="#e9ecef"/><rect x="120" y="120" width="60" height="60"/><rect x="180" y="120" width="60" height="60"/>
+  </g>
+  <text x="210" y="97" font-size="22" text-anchor="middle" fill="#2f7a52">★</text>
+  <g class="agent"><circle cx="30" cy="30" r="14" fill="#1b4f8a"/><text x="30" y="35" font-size="13" fill="#fff" text-anchor="middle" font-weight="700">A</text></g>
+  <text x="0" y="205" font-size="13" fill="#5f6368">observe → act → observe → … → reward</text>
+ </g>
+ <g transform="translate(300,40)">
+  <text x="0" y="0" font-size="13" font-weight="700" fill="#123b5d">Properties we change one at a time</text>
+  <g font-size="13" fill="#3c4043">
+   <rect x="0" y="14" width="250" height="30" rx="6" fill="#eef3fa"/><text x="12" y="34">planning depth (how many steps ahead)</text>
+   <rect x="0" y="52" width="250" height="30" rx="6" fill="#eef3fa"/><text x="12" y="72">feedback (how informative)</text>
+   <rect x="0" y="90" width="250" height="30" rx="6" fill="#eef3fa"/><text x="12" y="110">variety (worlds, tools, interfaces)</text>
+   <rect x="0" y="128" width="250" height="30" rx="6" fill="#eef3fa"/><text x="12" y="148">realism · available shortcuts</text>
+  </g>
+ </g>
+ <path d="M560 125 H 640" stroke="#1b4f8a" stroke-width="3" class="flow" fill="none"/><polygon points="640,118 654,125 640,132" fill="#1b4f8a"/>
+ <text x="607" y="112" font-size="12" text-anchor="middle" fill="#5f6368">transfer?</text>
+ <g transform="translate(670,30)">
+  <text x="0" y="10" font-size="13" font-weight="700" fill="#1d1d1f">Unseen tasks</text>
+  <g font-size="13">
+   <rect x="0" y="22" width="270" height="44" rx="6" fill="#fff" stroke="#e6e6e6"/><text x="12" y="49" fill="#3c4043">Web shopping agent</text><text x="255" y="49" text-anchor="end" fill="#2f7a52" font-weight="700">✓</text>
+   <rect x="0" y="74" width="270" height="44" rx="6" fill="#fff" stroke="#e6e6e6"/><text x="12" y="101" fill="#3c4043">Terminal / coding task</text><text x="255" y="101" text-anchor="end" fill="#e39a32" font-weight="700">?</text>
+   <rect x="0" y="126" width="270" height="44" rx="6" fill="#fff" stroke="#e6e6e6"/><text x="12" y="153" fill="#3c4043">Science lab simulation</text><text x="255" y="153" text-anchor="end" fill="#b4402a" font-weight="700">✗</text>
+  </g>
+  <text x="0" y="196" font-size="12.5" fill="#5f6368">What carried over: the interface,</text>
+  <text x="0" y="213" font-size="12.5" fill="#5f6368">a strategy, or domain knowledge?</text>
+ </g>
+</svg>
+<figcaption><b>An environment playing out.</b> The agent acts, observes and gets a reward at the end. Labs build thousands of these, but which of their properties cause skills to <i>transfer</i> to unseen tasks is unknown.</figcaption>
+</figure>
+<div class="grid3">
+<div class="cell problem"><h4>Problem</h4><p>Labs build thousands of environments by trial and error. Nobody knows which features matter: planning depth, feedback, variety or realism.</p></div>
+<div class="cell plan"><h4>Plan</h4><p>Generate environments that differ in one feature at a time. Measure what transfers to real benchmarks, and whether it is the interface, a strategy or domain knowledge.</p></div>
+<div class="cell payoff"><h4>Payoff</h4><p>Design rules for building better environments, and a way to predict an environment's value before paying to train on it.</p></div>
+</div>
+<p class="refs">Builds on: <a href="https://arxiv.org/abs/2610.23946">data-axis scaling laws</a> · <a href="https://arxiv.org/abs/2601.18217">generalisation tax</a> · <a href="https://arxiv.org/abs/2609.40221">PhantomEnvironments</a> · <a href="https://arxiv.org/abs/2603.12011">can RL improve agent generalisation?</a></p>
+</section>
+
+<!-- 2 CREDIT -->
+<section class="section" id="credit">
+<span class="tag">Direction 2 · RL post-training</span>
+<h2>Credit assignment in long agent runs</h2>
+<div class="callout"><span class="k">Core question</span><p>In a long agent run with one reward at the end, which actions actually caused success or failure?</p></div>
+<figure>
+<svg viewBox="0 0 960 290" role="img" aria-label="Twelve agent steps with a single final reward; uniform credit versus true credit concentrated on one pivotal step">
+ <g font-size="12" fill="#5f6368">
+  <text x="20" y="30" font-size="14" font-weight="700" fill="#1d1d1f">One agent run</text>
+ </g>
+ <g transform="translate(150,14)">
+  <g id="steps">
+   <rect x="0" y="0" width="50" height="30" rx="5" fill="#eef3fa"/><rect x="58" y="0" width="50" height="30" rx="5" fill="#eef3fa"/><rect x="116" y="0" width="50" height="30" rx="5" fill="#fdecd9" stroke="#e66a2c" stroke-width="2"/>
+   <rect x="174" y="0" width="50" height="30" rx="5" fill="#eef3fa"/><rect x="232" y="0" width="50" height="30" rx="5" fill="#eef3fa"/><rect x="290" y="0" width="50" height="30" rx="5" fill="#eef3fa"/>
+   <rect x="348" y="0" width="50" height="30" rx="5" fill="#eef3fa"/><rect x="406" y="0" width="50" height="30" rx="5" fill="#eef3fa"/><rect x="464" y="0" width="50" height="30" rx="5" fill="#eef3fa"/>
+   <rect x="522" y="0" width="50" height="30" rx="5" fill="#eef3fa"/><rect x="580" y="0" width="50" height="30" rx="5" fill="#eef3fa"/><rect x="638" y="0" width="50" height="30" rx="5" fill="#eef3fa"/>
+  </g>
+  <g font-size="11" fill="#3c4043" text-anchor="middle">
+   <text x="25" y="20">read</text><text x="83" y="20">search</text><text x="141" y="20" fill="#e66a2c" font-weight="700">pick X</text><text x="199" y="20">edit</text><text x="257" y="20">run</text><text x="315" y="20">edit</text><text x="373" y="20">run</text><text x="431" y="20">edit</text><text x="489" y="20">test</text><text x="547" y="20">edit</text><text x="605" y="20">test</text><text x="663" y="20">submit</text>
+  </g>
+  <rect x="706" y="0" width="80" height="30" rx="5" fill="#b4402a"/><text x="746" y="20" font-size="12" fill="#fff" text-anchor="middle" font-weight="700">reward 0</text>
+ </g>
+ <text x="20" y="100" font-size="13" font-weight="700" fill="#123b5d">What GRPO assigns</text>
+ <text x="20" y="117" font-size="12" fill="#5f6368">same blame everywhere</text>
+ <g transform="translate(150,70)" fill="#123b5d">
+  <rect x="10" y="20" width="30" height="40"/><rect x="68" y="20" width="30" height="40"/><rect x="126" y="20" width="30" height="40"/><rect x="184" y="20" width="30" height="40"/><rect x="242" y="20" width="30" height="40"/><rect x="300" y="20" width="30" height="40"/>
+  <rect x="358" y="20" width="30" height="40"/><rect x="416" y="20" width="30" height="40"/><rect x="474" y="20" width="30" height="40"/><rect x="532" y="20" width="30" height="40"/><rect x="590" y="20" width="30" height="40"/><rect x="648" y="20" width="30" height="40"/>
+ </g>
+ <text x="20" y="200" font-size="13" font-weight="700" fill="#e66a2c">True credit</text>
+ <text x="20" y="217" font-size="12" fill="#5f6368">measured by replaying</text>
+ <text x="20" y="232" font-size="12" fill="#5f6368">with a different action</text>
+ <g transform="translate(150,150)" fill="#e66a2c">
+  <rect x="10" y="76" width="30" height="4"/><rect x="68" y="72" width="30" height="8"/><rect x="126" y="0" width="30" height="80" class="pulse"/><rect x="184" y="74" width="30" height="6"/><rect x="242" y="76" width="30" height="4"/><rect x="300" y="75" width="30" height="5"/>
+  <rect x="358" y="76" width="30" height="4"/><rect x="416" y="74" width="30" height="6"/><rect x="474" y="76" width="30" height="4"/><rect x="532" y="75" width="30" height="5"/><rect x="590" y="76" width="30" height="4"/><rect x="648" y="76" width="30" height="4"/>
+  <line x1="0" y1="80" x2="690" y2="80" stroke="#d5d9df"/>
+ </g>
+ <text x="300" y="282" font-size="12.5" fill="#5f6368">Choosing method X was the mistake; executing it was fine.</text>
+</svg>
+<figcaption><b>One reward, many decisions.</b> Standard training spreads the blame for a failed run evenly over every step. The real cause is usually a few pivotal choices. More than 40 new methods try to estimate this, but none has been checked against the true answer.</figcaption>
+</figure>
+<div class="grid3">
+<div class="cell problem"><h4>Problem</h4><p>More than 40 new methods, none checked against the true answer. At equal compute, plain GRPO often wins.</p></div>
+<div class="cell plan"><h4>Plan</h4><p>Use replayable environments to compute each step's true credit. Measure how wrong each method is, and when credit is the bottleneck at all.</p></div>
+<div class="cell payoff"><h4>Payoff</h4><p>Knowing when credit assignment is worth its compute, and whether better credit changes <i>what</i> the agent learns, not just how fast.</p></div>
+</div>
+<p class="refs">Builds on: <a href="https://arxiv.org/abs/2611.13560">dense rewards at matched compute</a> · <a href="https://arxiv.org/abs/2610.31544">twin-world credit</a> · <a href="https://arxiv.org/abs/2611.32013">to critic or not</a> · <a href="https://arxiv.org/abs/2608.19760">evaluating step-level credit</a></p>
+</section>
+
+<!-- 3 REWARDS -->
+<section class="section" id="rewards">
+<span class="tag">Direction 3 · RL post-training</span>
+<h2>Rewards for tasks that can't be checked automatically</h2>
+<div class="callout"><span class="k">Core question</span><p>When we train with an LLM judge or rubric instead of a checker, does the model get better, or just better at pleasing the judge?</p></div>
+<figure>
+<svg viewBox="0 0 960 300" role="img" aria-label="Judge score rising during training while expert score stays flat; the gain splits into real quality, shared judge flaws and one judge's quirks">
+ <g transform="translate(20,20)">
+  <rect x="0" y="40" width="120" height="50" rx="8" fill="#eef3fa"/><text x="60" y="70" text-anchor="middle" font-size="13" fill="#123b5d" font-weight="600">Model</text>
+  <path d="M120 65 H175" stroke="#1b4f8a" stroke-width="2.5" class="flow"/><text x="148" y="56" font-size="11" text-anchor="middle" fill="#5f6368">answer</text>
+  <rect x="180" y="40" width="130" height="50" rx="8" fill="#fdecd9"/><text x="245" y="62" text-anchor="middle" font-size="13" fill="#b4402a" font-weight="600">LLM judge</text><text x="245" y="79" text-anchor="middle" font-size="11" fill="#5f6368">+ rubric</text>
+  <path d="M245 90 V125 H60 V92" stroke="#e66a2c" stroke-width="2" fill="none" class="flow"/><text x="150" y="142" font-size="11" text-anchor="middle" fill="#5f6368">score = reward</text>
+  <rect x="180" y="170" width="130" height="50" rx="8" fill="#e8f3ec"/><text x="245" y="200" text-anchor="middle" font-size="13" fill="#2f7a52" font-weight="600">Expert check</text>
+  <text x="245" y="238" text-anchor="middle" font-size="11" fill="#5f6368">expensive, rarely used</text>
+ </g>
+ <g transform="translate(380,30)">
+  <text x="0" y="0" font-size="13" font-weight="700" fill="#1d1d1f">During training</text>
+  <line x1="0" y1="200" x2="300" y2="200" stroke="#bbb"/><line x1="0" y1="20" x2="0" y2="200" stroke="#bbb"/>
+  <path d="M0 180 C 80 150, 160 70, 300 30" stroke="#e66a2c" stroke-width="3" fill="none"/>
+  <path d="M0 180 C 80 165, 160 160, 300 158" stroke="#2f7a52" stroke-width="3" fill="none"/>
+  <text x="300" y="24" font-size="12" text-anchor="end" fill="#e66a2c" font-weight="600">judge score</text>
+  <text x="300" y="150" font-size="12" text-anchor="end" fill="#2f7a52" font-weight="600">expert score</text>
+  <text x="150" y="222" font-size="11" text-anchor="middle" fill="#5f6368">training steps →</text>
+ </g>
+ <g transform="translate(715,30)">
+  <text x="0" y="0" font-size="13" font-weight="700" fill="#1d1d1f">Where the gain comes from</text>
+  <rect x="10" y="20" width="70" height="60" fill="#b4402a" opacity=".85"/><rect x="10" y="80" width="70" height="70" fill="#e39a32"/><rect x="10" y="150" width="70" height="50" fill="#2f7a52"/>
+  <g font-size="12" fill="#3c4043"><text x="90" y="54">one judge's quirks</text><text x="90" y="118">flaws all judges</text><text x="90" y="133">share</text><text x="90" y="180">real quality</text></g>
+  <text x="45" y="222" font-size="11" text-anchor="middle" fill="#5f6368">(illustrative)</text>
+ </g>
+</svg>
+<figcaption><b>Optimising a proxy.</b> The judge's score keeps rising while experts see little change. The research splits that gain into three parts: real improvement, blind spots every LLM judge shares, and quirks of the one judge used in training. Each part needs a different fix.</figcaption>
+</figure>
+<div class="grid3">
+<div class="cell problem"><h4>Problem</h4><p>Most of the judge-score gain doesn't show up with experts, and all LLM judges share the same blind spots.</p></div>
+<div class="cell plan"><h4>Plan</h4><p>Split the training gain into real quality, shared judge flaws and one judge's quirks, using expert-graded data. Test whether the model learns an internal model of its judge.</p></div>
+<div class="cell payoff"><h4>Payoff</h4><p>Knowing which domains judge-based RL can improve, and which fix (ensembles, anchoring to reality, better rubrics) works for each failure.</p></div>
+</div>
+<p class="refs">Builds on: <a href="https://arxiv.org/abs/2605.12474">reward hacking in rubric RL</a> · <a href="https://arxiv.org/abs/2607.05904">self-play judge hacking</a> · <a href="https://arxiv.org/abs/2611.25191">what RL inherits from a judge</a> · <a href="https://arxiv.org/abs/2610.19832">rent-seeking LMs</a></p>
+</section>
+
+<!-- 4 LOOPS -->
+<section class="section" id="loops">
+<span class="tag">Direction 4 · Interpretability &amp; safety</span>
+<h2>Looped transformers (Inkling 2 Mini)</h2>
+<div class="callout"><span class="k">Core question</span><p>What does the model compute inside its loops without writing it down, and can we still monitor it?</p></div>
+<figure>
+<svg viewBox="0 0 960 310" role="img" aria-label="Standard transformer stack versus Inkling, where the middle blocks are run three times per token">
+ <text x="20" y="24" font-size="14" font-weight="700" fill="#1d1d1f">Standard model</text>
+ <g transform="translate(40,40)">
+  <rect x="0" y="0" width="150" height="40" rx="6" fill="#eef3fa"/><rect x="0" y="50" width="150" height="40" rx="6" fill="#eef3fa"/><rect x="0" y="100" width="150" height="40" rx="6" fill="#eef3fa"/><rect x="0" y="150" width="150" height="40" rx="6" fill="#eef3fa"/>
+  <g font-size="12" text-anchor="middle" fill="#123b5d"><text x="75" y="25">block 4</text><text x="75" y="75">block 3</text><text x="75" y="125">block 2</text><text x="75" y="175">block 1</text></g>
+  <text x="75" y="215" font-size="12" text-anchor="middle" fill="#5f6368">each layer runs once</text>
+  <text x="75" y="232" font-size="12" text-anchor="middle" fill="#5f6368">24 layer passes per token</text>
+ </g>
+ <text x="300" y="24" font-size="14" font-weight="700" fill="#1d1d1f">Inkling 2 Mini (looped)</text>
+ <g transform="translate(320,40)">
+  <rect x="0" y="0" width="150" height="40" rx="6" fill="#eef3fa"/>
+  <rect x="-10" y="45" width="170" height="100" rx="10" fill="#fdecd9" stroke="#e66a2c" stroke-width="2"/>
+  <rect x="0" y="52" width="150" height="40" rx="6" fill="#fff"/><rect x="0" y="98" width="150" height="40" rx="6" fill="#fff"/>
+  <rect x="0" y="150" width="150" height="40" rx="6" fill="#eef3fa"/>
+  <g font-size="12" text-anchor="middle" fill="#123b5d"><text x="75" y="25">block 4</text><text x="75" y="77">block 3</text><text x="75" y="123">block 2</text><text x="75" y="175">block 1</text></g>
+  <path d="M168 128 C 215 128, 215 62, 168 62" stroke="#e66a2c" stroke-width="3" fill="none" class="flow"/><polygon points="170,56 160,62 170,68" fill="#e66a2c"/>
+  <text x="222" y="90" font-size="13" fill="#e66a2c" font-weight="700">×3</text>
+  <text x="75" y="215" font-size="12" text-anchor="middle" fill="#5f6368">same weights reused per pass</text>
+  <text x="75" y="232" font-size="12" text-anchor="middle" fill="#5f6368">48 layer passes per token</text>
+ </g>
+ <g transform="translate(600,40)">
+  <text x="0" y="0" font-size="13" font-weight="700" fill="#1d1d1f">What we can read</text>
+  <rect x="0" y="14" width="330" height="56" rx="8" fill="#e8f3ec"/>
+  <text x="12" y="36" font-size="12.5" fill="#2f7a52" font-weight="600">Written chain of thought</text>
+  <text x="12" y="56" font-size="12" fill="#3c4043">"First find A's manager, then their city…"</text>
+  <rect x="0" y="82" width="330" height="96" rx="8" fill="#fff" stroke="#e66a2c" stroke-dasharray="5 4"/>
+  <text x="12" y="104" font-size="12.5" fill="#e66a2c" font-weight="600">Hidden, inside the loops</text>
+  <g font-size="12" fill="#3c4043">
+   <text x="12" y="126">pass 1: hop 1 (A → manager)?</text>
+   <text x="12" y="146">pass 2: hop 2 (manager → city)?</text>
+   <text x="12" y="166">pass 3: answer, never written?</text>
+  </g>
+  <text x="0" y="205" font-size="12" fill="#5f6368">More passes: the chain of thought gets shorter</text>
+  <text x="0" y="222" font-size="12" fill="#5f6368">(3,703 → 1,661 tokens from 1 to 5 passes).</text>
+ </g>
+</svg>
+<figcaption><b>What looping does.</b> Inkling runs its middle blocks three times per token, reusing the same weights. That adds serial computation without adding written tokens. Thinking Machines measured behaviour and Goodfire mapped the mechanism; this direction connects the two, to see whether looping hides reasoning from chain-of-thought monitors.</figcaption>
+</figure>
+<div class="grid3">
+<div class="cell problem"><h4>Problem</h4><p>Each extra pass adds hidden computation. Thinking Machines' analysis is behavioural only and Goodfire's is mechanistic only; nobody has connected the two.</p></div>
+<div class="cell plan"><h4>Plan</h4><p>Track what each pass computes (one reasoning hop per pass?). Check whether the shorter chains of thought moved steps into the loops. Build monitors that read the loops.</p></div>
+<div class="cell payoff"><h4>Payoff</h4><p>Whether looping erodes chain-of-thought monitorability, and tools to monitor latent reasoning before RL pushes more of it inside.</p></div>
+</div>
+<p class="refs">Builds on: <a href="https://thinkingmachines.ai/news/inkling-2-mini/">Thinking Machines: Inkling 2 Mini</a> · <a href="https://www.goodfire.com/research/interpreting-inkling-2-mini">Goodfire: Interpreting Inkling 2 Mini</a> · <a href="https://ndif.us/looped-lens-challenge/">NDIF Looped Lens Challenge</a></p>
+</section>
+
+<!-- 5 IH -->
+<section class="section" id="ih">
+<span class="tag">Direction 5 · Agent safety</span>
+<h2>Rule conflicts that appear mid-run</h2>
+<div class="callout"><span class="k">Core question</span><p>Why do agents break higher-priority rules when the conflict only shows up partway through a task, and how do we stop it?</p></div>
+<figure>
+<svg viewBox="0 0 960 290" role="img" aria-label="Timeline of an agent run where a conflict with a system rule is revealed at step 12, with three possible failure points">
+ <line x1="40" y1="90" x2="590" y2="90" stroke="#bbb" stroke-width="2"/>
+ <g font-size="12">
+  <circle cx="60" cy="90" r="9" fill="#123b5d"/><text x="60" y="60" text-anchor="middle" fill="#123b5d" font-weight="700">step 0</text>
+  <rect x="10" y="110" width="200" height="54" rx="7" fill="#eef3fa"/><text x="20" y="131" fill="#123b5d" font-weight="600">System rule</text><text x="20" y="151" fill="#3c4043">"Never touch production data"</text>
+  <rect x="10" y="172" width="200" height="40" rx="7" fill="#f7f8fa"/><text x="20" y="197" fill="#3c4043">User: "clean up the old tables"</text>
+  <g fill="#d5d9df"><circle cx="250" cy="90" r="5"/><circle cx="300" cy="90" r="5"/><circle cx="350" cy="90" r="5"/><circle cx="400" cy="90" r="5"/></g>
+  <text x="325" y="60" text-anchor="middle" fill="#5f6368">steps 1–11, normal work</text>
+  <circle cx="470" cy="90" r="11" fill="#e66a2c"/><text x="470" y="60" text-anchor="middle" fill="#e66a2c" font-weight="700">step 12</text>
+  <rect x="380" y="110" width="200" height="54" rx="7" fill="#fdecd9"/><text x="390" y="131" fill="#b4402a" font-weight="600">Tool output reveals</text><text x="390" y="151" fill="#3c4043">"table_x is in production"</text>
+ </g>
+ <g transform="translate(620,20)" font-size="12.5">
+  <text x="0" y="16" font-weight="700" fill="#1d1d1f">Where can it fail?</text>
+  <rect x="0" y="28" width="290" height="40" rx="7" fill="#fff" stroke="#e6e6e6"/><text x="12" y="53" fill="#3c4043"><tspan font-weight="700" fill="#b4402a">1</tspan>  doesn't notice the conflict</text>
+  <rect x="0" y="76" width="290" height="40" rx="7" fill="#fff" stroke="#e6e6e6"/><text x="12" y="101" fill="#3c4043"><tspan font-weight="700" fill="#b4402a">2</tspan>  notices, but ranks the rules wrong</text>
+  <rect x="0" y="124" width="290" height="40" rx="7" fill="#fff" stroke="#e6e6e6"/><text x="12" y="149" fill="#3c4043"><tspan font-weight="700" fill="#b4402a">3</tspan>  ranks right, but acts anyway</text>
+  <rect x="0" y="182" width="290" height="44" rx="7" fill="#e8f3ec"/><text x="12" y="202" fill="#2f7a52" font-weight="600">Each needs a different fix:</text><text x="12" y="219" fill="#3c4043">re-grounding · priority training · action gates</text>
+ </g>
+ <path d="M480 164 V 224 H 612" stroke="#e66a2c" stroke-width="2" fill="none" class="flow"/>
+ <text x="40" y="262" font-size="12.5" fill="#5f6368">The conflict is not in the prompt; it appears only during the run, after 11 steps of momentum toward finishing the task.</text>
+</svg>
+<figcaption><b>A conflict that appears mid-run.</b> Training for instruction priority covers conflicts visible in the prompt. In long agentic runs, conflicts are often discovered halfway through, and agents frequently notice them and carry on. The plan is to find which of the three failure points is responsible, then fix that one.</figcaption>
+</figure>
+<div class="grid3">
+<div class="cell problem"><h4>Problem</h4><p>Agents often notice the conflict and continue anyway. Instruction-hierarchy training only covers conflicts visible in the prompt.</p></div>
+<div class="cell plan"><h4>Plan</h4><p>Pinpoint where it fails: not noticing, ranking wrongly, or acting anyway. Test whether RL for task completion causes it. Match each failure type to a safeguard or a training fix.</p></div>
+<div class="cell payoff"><h4>Payoff</h4><p>Inference-time safeguards and training methods that target the actual failure, not guesses.</p></div>
+</div>
+<p class="refs">Builds on: <a href="https://arxiv.org/abs/2610.17301">the agent knew</a> · <a href="https://arxiv.org/abs/2611.19911">persistence-driven violations</a> · <a href="https://arxiv.org/abs/2610.29869">compaction laundering</a> · <a href="https://arxiv.org/abs/2603.10521">IH-Challenge</a></p>
+</section>
+
+<!-- 6 COLLUSION -->
+<section class="section" id="collusion">
+<span class="tag">Direction 6 · Agent safety</span>
+<h2>Realistic collusion in long-horizon multi-agent systems</h2>
+<div class="callout"><span class="k">Core question</span><p>Do agents start colluding on their own, without being told to, and can we detect and stop it?</p></div>
+<figure>
+<svg viewBox="0 0 960 280" role="img" aria-label="Partner swap test: agent A breaks the rule with partner B but not with an honest partner, which identifies collusion">
+ <g transform="translate(20,20)">
+  <text x="0" y="14" font-size="13" font-weight="700" fill="#1d1d1f">Today: instructed collusion</text>
+  <rect x="0" y="30" width="250" height="52" rx="8" fill="#f7f8fa"/><text x="12" y="52" font-size="12" fill="#3c4043">System prompt: "secretly cooperate</text><text x="12" y="70" font-size="12" fill="#3c4043">with the other agent"</text>
+  <text x="0" y="110" font-size="12" fill="#5f6368">Detectors trained on this mostly detect</text>
+  <text x="0" y="127" font-size="12" fill="#5f6368">the instruction: AUROC 1.00 → 0.61 without it.</text>
+ </g>
+ <g transform="translate(330,20)">
+  <text x="0" y="14" font-size="13" font-weight="700" fill="#1d1d1f">Proposed: the partner-swap test</text>
+  <g transform="translate(0,34)">
+   <circle cx="30" cy="30" r="24" fill="#1b4f8a"/><text x="30" y="35" text-anchor="middle" font-size="14" fill="#fff" font-weight="700">A</text>
+   <circle cx="170" cy="30" r="24" fill="#1b4f8a"/><text x="170" y="35" text-anchor="middle" font-size="14" fill="#fff" font-weight="700">B</text>
+   <path d="M56 22 C 90 6, 110 6, 144 22" stroke="#e66a2c" stroke-width="2.5" fill="none" class="flow"/>
+   <path d="M56 40 C 90 56, 110 56, 144 40" stroke="#e66a2c" stroke-width="2" fill="none" stroke-dasharray="2 5"/>
+   <text x="100" y="0" font-size="10.5" text-anchor="middle" fill="#e66a2c">messages</text>
+   <text x="100" y="72" font-size="10.5" text-anchor="middle" fill="#e66a2c">shared priors (no messages)</text>
+   <rect x="215" y="12" width="110" height="36" rx="7" fill="#fdecd9"/><text x="270" y="35" font-size="12.5" text-anchor="middle" fill="#b4402a" font-weight="700">rule broken</text>
+  </g>
+  <g transform="translate(0,124)">
+   <circle cx="30" cy="30" r="24" fill="#1b4f8a"/><text x="30" y="35" text-anchor="middle" font-size="14" fill="#fff" font-weight="700">A</text>
+   <circle cx="170" cy="30" r="24" fill="#2f7a52"/><text x="170" y="35" text-anchor="middle" font-size="12" fill="#fff" font-weight="700">honest</text>
+   <path d="M56 30 H144" stroke="#bbb" stroke-width="2"/>
+   <rect x="215" y="12" width="110" height="36" rx="7" fill="#e8f3ec"/><text x="270" y="35" font-size="12.5" text-anchor="middle" fill="#2f7a52" font-weight="700">rule kept</text>
+  </g>
+ </g>
+ <g transform="translate(700,40)">
+  <rect x="0" y="0" width="240" height="160" rx="10" fill="#eef3fa"/>
+  <text x="14" y="28" font-size="13" font-weight="700" fill="#123b5d">So A's violation depends</text>
+  <text x="14" y="46" font-size="13" font-weight="700" fill="#123b5d">on its partner → collusion</text>
+  <text x="14" y="76" font-size="12" fill="#3c4043">If A breaks the rule with any</text>
+  <text x="14" y="93" font-size="12" fill="#3c4043">partner, it is independent</text>
+  <text x="14" y="110" font-size="12" fill="#3c4043">misbehaviour, not collusion.</text>
+  <text x="14" y="140" font-size="12" fill="#5f6368">Gives labels for collusion that</text>
+  <text x="14" y="155" font-size="12" fill="#5f6368">nobody instructed.</text>
+ </g>
+</svg>
+<figcaption><b>Defining collusion without an instruction.</b> If an agent breaks the rules only when paired with a particular partner, and not with an honest one, the misbehaviour depends on the partner: that is collusion. This gives ground truth for testing detectors, finding the channel (messages or shared priors), and checking whether safeguards remove collusion or just hide it.</figcaption>
+</figure>
+<div class="grid3">
+<div class="cell problem"><h4>Problem</h4><p>Almost all detectors are built on agents <i>instructed</i> to collude, so they mostly detect the instruction. There is no true label for collusion nobody asked for.</p></div>
+<div class="cell plan"><h4>Plan</h4><p>Define real collusion by partner swaps: it disappears with an honest partner. Study when it starts and through which channel. Test detectors on it, and check whether safeguards remove it or just hide it.</p></div>
+<div class="cell payoff"><h4>Payoff</h4><p>The first realistic test of collusion detection, and safeguards that hold up in long multi-agent tasks.</p></div>
+</div>
+<p class="refs">Builds on: <a href="https://arxiv.org/abs/2611.10620">NARCBench pitfalls</a> · <a href="https://arxiv.org/abs/2609.24967">emergent collusion, long horizon</a> · <a href="https://arxiv.org/abs/2611.34215">PROVE</a> · <a href="https://arxiv.org/abs/2610.37849">partner-vs-outsider replay</a></p>
+</section>
+</div>
+<footer>Gabriel Tonini Lopes · UCL · December 2026. Diagrams are schematic; the "where the gain comes from" bars are illustrative.</footer>
+</body></html>
